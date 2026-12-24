@@ -1,0 +1,7 @@
+payment_id,order_id,payment_method,amount_cents
+1,101,credit_card,15000
+2,102,bank_transfer,25000
+3,103,credit_card,8000
+4,104,credit_card,42000
+5,105,coupon,5000
+6,106,credit_card,12000

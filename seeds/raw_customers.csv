@@ -1,0 +1,6 @@
+customer_id,first_name,last_name,email,city,created_at
+1,Ahmet,Yilmaz,ahmet@example.com,Ankara,2026-01-10
+2,Ayse,Kaya,ayse@example.com,Istanbul,2026-01-12
+3,Mehmet,Demir,mehmet@example.com,Izmir,2026-02-05
+4,Zeynep,Celik,zeynep@example.com,Ankara,2026-02-20
+5,Can,Ozturk,can@example.com,Bursa,2026-03-01

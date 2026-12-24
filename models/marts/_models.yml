@@ -1,0 +1,28 @@
+version: 2
+
+models:
+  - name: fct_orders
+    description: Sipariş bazlı fact tablosu
+    columns:
+      - name: order_id
+        tests:
+          - unique
+          - not_null
+      - name: customer_id
+        tests:
+          - not_null
+          - relationships:
+              to: ref('dim_customers')
+              field: customer_id
+      - name: order_status
+        tests:
+          - accepted_values:
+              values: ['completed', 'returned', 'placed']
+
+  - name: dim_customers
+    description: Müşteri boyut ve özet metrik tablosu
+    columns:
+      - name: customer_id
+        tests:
+          - unique
+          - not_null
